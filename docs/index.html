@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132622">
+  <title>Hirthanan Subenderan | Software Engineer at Google</title>
+  <meta name="description" content="Hirthanan Subenderan is a software engineer at Google in New York. Explore his work on distributed data systems for Ads bidding, ChromeOS telemetry, and privacy-preserving measurement.">
+  <link rel="canonical" href="https://hirthanan.github.io/">
+  <link rel="icon" type="image/png" href="monogram.png">
+  <link rel="stylesheet" href="portfolio.css">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Hirthanan Subenderan | Software Engineer at Google">
+  <meta property="og:description" content="Distributed data systems, Google Ads bidding infrastructure, and privacy-preserving measurement in ChromeOS.">
+  <meta property="og:url" content="https://hirthanan.github.io/">
+  <meta property="og:image" content="https://hirthanan.github.io/portfolio-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hirthanan Subenderan, software engineer at Google in New York">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfilePage","url":"https://hirthanan.github.io/","mainEntity":{"@type":"Person","@id":"https://hirthanan.github.io/#person","name":"Hirthanan Subenderan","jobTitle":"Software Engineer","url":"https://hirthanan.github.io/","image":"https://hirthanan.github.io/hirthanan-subenderan.jpg","worksFor":{"@type":"Organization","name":"Google"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Waterloo"},"workLocation":{"@type":"Place","name":"New York, NY"},"knowsAbout":["Distributed systems","Data infrastructure","Google Ads bidding","ChromeOS","Privacy engineering"],"sameAs":["https://github.com/hirthanan","https://www.linkedin.com/in/hirthanan/"]}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#top" aria-label="Hirthanan Subenderan, home"><span class="monogram" aria-hidden="true">hs<span>.</span></span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="person">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-role">Software engineer at Google</p>
+          <h1 id="person">Hirthanan<br><em>Subenderan</em></h1>
+          <p class="intro">I build distributed data systems for Google Ads. Before that, I worked on privacy-preserving measurement and reliability in ChromeOS.</p>
+          <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="linear light-link" href="https://github.com/hirthanan">GitHub</a></div>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-image"><img src="hirthanan-subenderan.jpg" alt="Hirthanan Subenderan" width="732" height="728" fetchpriority="high"></div>
+          <figcaption><span class="pin" aria-hidden="true"></span>New York, NY</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="work section wrap" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="eyebrow">ChromeOS <span class="sep">/</span> Open source</p>
+          <h3>Measuring the first moments of boot</h3>
+          <p>ChromeOS could emit metrics before its persistent storage was ready. Those events were lost. I changed the metrics writer to capture them during startup and updated the upload service to collect them later.</p>
+          <div class="links"><a class="linear" href="https://chromium.googlesource.com/chromiumos/platform2/+/873f7de85beca9fffdf56aeee70dc65ddaa56626">Capture change</a><a class="linear" href="https://chromium.googlesource.com/chromiumos/platform2/+/af8e6fdb36c382614449fa4fb91b8e4fbc2c38e7">Uploader &amp; tests</a></div>
+        </div>
+        <figure class="flow" aria-labelledby="flow-caption">
+          <figcaption id="flow-caption">Early-boot metrics</figcaption>
+          <ol>
+            <li><i aria-hidden="true"></i><div><strong>System startup</strong><span>A process records a metric.</span></div></li>
+            <li><i aria-hidden="true"></i><div><strong>Temporary storage</strong><span>Each process writes its own file.</span></div></li>
+            <li><i aria-hidden="true"></i><div><strong>Upload service</strong><span>Buffered metrics are collected.</span></div></li>
+          </ol>
+        </figure>
+      </article>
+      <div class="work-pair">
+        <article>
+          <p class="eyebrow">Google Ads <span class="sep">/</span> Data infrastructure</p>
+          <h3>Infrastructure for automated bidding</h3>
+          <p>I work on the algorithms and data pipelines behind automated bidding in Google Search Ads. My focus is keeping the data reliable and the computations correct as the systems scale.</p>
+          <a class="linear" href="https://support.google.com/google-ads/answer/7065882?hl=en">How Smart Bidding works</a>
+        </article>
+        <article>
+          <p class="eyebrow">Privacy engineering <span class="sep">/</span> Invention</p>
+          <h3>Privacy-preserving device measurement</h3>
+          <p>I’m a co-inventor on a published US patent application for tracking the lifecycle of computing devices while preserving privacy.</p>
+          <a class="linear" href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260368347">Read the patent application <span class="format">(PDF)</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="background" id="background" aria-labelledby="background-title">
+      <div class="wrap background-inner">
+        <h2 id="background-title">Background</h2>
+        <dl class="history">
+          <div><dt>Google</dt><dd><strong>Software engineering</strong><span>Search Ads bidding, Performance Max campaign infrastructure, and ChromeOS data infrastructure.</span></dd></div>
+          <div><dt>Wish</dt><dd><strong>Core infrastructure</strong><span>Software engineering internship on the core infrastructure team.</span></dd></div>
+          <div><dt>University of Waterloo</dt><dd><strong>Honours Bachelor of Computer Science</strong><span>Co-operative program with a Business Option.</span></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <div><h2 id="contact-title">Get in touch</h2><p>You can reach me on LinkedIn or explore my public code on GitHub.</p></div>
+      <div class="actions"><a class="button dark-button" href="https://www.linkedin.com/in/hirthanan/">Connect on LinkedIn</a><a class="linear" href="https://github.com/hirthanan">GitHub</a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Hirthanan Subenderan</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
